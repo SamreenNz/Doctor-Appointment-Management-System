@@ -1,0 +1,3 @@
+includes/dbconnection.php
+.env
+*.log
